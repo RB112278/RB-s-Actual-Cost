@@ -1,0 +1,98 @@
+
+> true-cost-ai@0.1.0 dev
+> next dev --turbopack
+
+   ▲ Next.js 15.4.6 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.21:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 995ms
+ ○ Compiling / ...
+ ✓ Compiled / in 2.1s
+ GET / 200 in 2336ms
+ GET / 200 in 86ms
+ ✓ Compiled /favicon.ico in 147ms
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 416ms
+ ✓ Compiled /api/analyze in 226ms
+API called - starting analysis
+Image received, length: 129359
+Calling OpenAI API...
+OpenAI API response received
+GPT Response: {"productName": "Human detected! 😄", "category": "Human", "materials": ["Carbon-based lifeform", "Water", "Oxygen", "Dreams and aspirations"], "estimatedBOM": {"lowUSD": 0, "highUSD": 0, "methodology": "Humans are priceless! But if you're curious, the raw materials in a human body are worth about $160 in chemicals."}, "marketPrice": {"lowUSD": 0, "highUSD": 0, "currency": "USD", "notes": "Humans are not for sale! (That would be illegal and unethical)"}, "environmentalImpact": {"carbonFootprint": {"kgCO2e": 0, "methodology": "Humans are carbon-neutral when breathing normally"}, "sustainabilityScore": 100, "recyclability": {"percentage": 100, "notes": "Humans are 100% biodegradable and return to nature"}, "environmentalNotes": "Humans are actually pretty eco-friendly when you think about it!"}, "confidence": 1, "caution": "Hey there, beautiful human! 👋 This app is for analyzing products, not people. But you look great today!"}
+Parsed JSON: {
+  productName: 'Human detected! 😄',
+  category: 'Human',
+  materials: [
+    'Carbon-based lifeform',
+    'Water',
+    'Oxygen',
+    'Dreams and aspirations'
+  ],
+  estimatedBOM: {
+    lowUSD: 0,
+    highUSD: 0,
+    methodology: "Humans are priceless! But if you're curious, the raw materials in a human body are worth about $160 in chemicals."
+  },
+  marketPrice: {
+    lowUSD: 0,
+    highUSD: 0,
+    currency: 'USD',
+    notes: 'Humans are not for sale! (That would be illegal and unethical)'
+  },
+  environmentalImpact: {
+    carbonFootprint: {
+      kgCO2e: 0,
+      methodology: 'Humans are carbon-neutral when breathing normally'
+    },
+    sustainabilityScore: 100,
+    recyclability: {
+      percentage: 100,
+      notes: 'Humans are 100% biodegradable and return to nature'
+    },
+    environmentalNotes: 'Humans are actually pretty eco-friendly when you think about it!'
+  },
+  confidence: 1,
+  caution: 'Hey there, beautiful human! 👋 This app is for analyzing products, not people. But you look great today!'
+}
+Final result: {
+  productName: 'Human detected! 😄',
+  category: 'Human',
+  materials: [
+    'Carbon-based lifeform',
+    'Water',
+    'Oxygen',
+    'Dreams and aspirations'
+  ],
+  estimatedBOM: {
+    lowUSD: 0,
+    highUSD: 0,
+    methodology: "Humans are priceless! But if you're curious, the raw materials in a human body are worth about $160 in chemicals."
+  },
+  marketPrice: {
+    lowUSD: 0,
+    highUSD: 0,
+    currency: 'USD',
+    notes: 'Humans are not for sale! (That would be illegal and unethical)'
+  },
+  environmentalImpact: {
+    carbonFootprint: {
+      kgCO2e: 0,
+      methodology: 'Humans are carbon-neutral when breathing normally'
+    },
+    sustainabilityScore: 100,
+    recyclability: {
+      percentage: 100,
+      notes: 'Humans are 100% biodegradable and return to nature'
+    },
+    environmentalNotes: 'Humans are actually pretty eco-friendly when you think about it!'
+  },
+  confidence: 1,
+  caution: 'Hey there, beautiful human! 👋 This app is for analyzing products, not people. But you look great today!'
+}
+ POST /api/analyze 200 in 9060ms
+ GET / 200 in 51ms
+ ⚠ Cross origin request detected from 192.168.1.21 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /favicon.ico?favicon.45db1c09.ico 200 in 223ms
