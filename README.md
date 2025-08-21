@@ -1,15 +1,15 @@
-# TrueCost AI - Real-Time Product Cost Analysis
+# RB's Actual Cost - Product Cost Analysis
 
-http://truecostai.netlify.app is a mobile-first web application that uses your device's camera to provide real-time analysis of products using GPT-5. It continuously analyzes the camera feed to identify products and estimate the true cost of materials (BOM - Bill of Materials) excluding labor, overhead, shipping, and marketing costs.
+RB's Actual Cost is a mobile-first web application that uses your device's camera to capture and analyze products using GPT-4 Vision. It identifies products and estimates the actual cost of materials (BOM - Bill of Materials) excluding labor, overhead, shipping, and marketing costs.
 
 ## Features
 
-- 📸 **Real-Time Camera Analysis**: Continuously analyzes live camera feed
-- 🤖 **AI Analysis**: Uses GPT-5 (latest model) to identify products and estimate material costs
+- 📸 **Camera Capture**: Take photos directly or upload from gallery
+- 🤖 **AI Analysis**: Uses GPT-4 Vision to identify products and estimate material costs
 - 📱 **Mobile-First Design**: Optimized for mobile devices with responsive UI
 - 💰 **Cost Breakdown**: Shows estimated low-high BOM costs in USD
 - 🏷️ **Product Identification**: Identifies product name, category, and materials
-- ⚡ **Live Updates**: Automatic analysis every 3 seconds with manual trigger option
+- 📝 **Methodology**: Explains how costs are estimated with confidence levels
 
 ## Getting Started
 
@@ -40,11 +40,11 @@ npm run dev
 
 ### Usage
 
-1. **Allow Camera Access**: When prompted, allow the app to access your device's camera
-2. **Start Analysis**: Tap "Start Analysis" to begin real-time product analysis
-3. **Point Camera**: Point your camera at any product to see live analysis
-4. **View Results**: See real-time updates showing product details and cost estimates
-5. **Manual Analysis**: Use "Analyze Now" for immediate analysis of current frame
+1. **Choose Capture Method**: Select either "Take Photo" or "Upload Photo"
+2. **Capture Product**: Take a photo using your camera or select from gallery
+3. **Analyze**: Tap "Analyze" to process the image
+4. **View Results**: See product details, BOM costs, market prices, and materials
+5. **Try Another**: Use "Analyze Another Product" to start over
 
 ## API Configuration
 
